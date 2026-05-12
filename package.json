@@ -1,0 +1,15 @@
+{
+  "name": "atividade-mini-e-commerce",
+  "version": "1.0.0",
+  "main": "mini-loja.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Luiz Henrique",
+  "license": "ISC",
+  "description": "Atividade de mini e-commerce para o curso de JavaScript",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
